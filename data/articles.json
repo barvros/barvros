@@ -169,7 +169,7 @@
     "category": "uzay",
     "author": "bilim-masasi",
     "date": "2026-11-19T12:00:00+03:00",
-    "updated": null,
+    "updated": "2026-11-29T16:31:00+03:00",
     "featured": false,
     "editorsPick": false,
     "special": false,
@@ -180,8 +180,9 @@
       "roket",
       "uzay ekonomisi"
     ],
-    "image": "assets/images/yeniden-kullanilabilir-roketler.jpg",
-    "imageAlt": "Gece gökyüzünde dikey yükselen parlak bir ışık izi",
+    "image": "assets/images/yeniden-kullanilabilir-roketler-mx1vmiu5.jpg",
+    "imageAlt": "Roket",
+    "imageCaption": "Fırlatma Anı - Fotoğraf : BBC",
     "readingTime": 2,
     "demo": true
   },
