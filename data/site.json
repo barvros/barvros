@@ -2,13 +2,13 @@
   "name": "BARVROS",
   "slogan": "Teknolojinin Yarınına Bugünden Bak.",
   "description": "BARVROS; yapay zekâ, bilim, uzay, donanım, yazılım, siber güvenlik, otomotiv ve geleceğin teknolojileri üzerine kaynaklı, editoryal bir dijital dergidir.",
-  "baseUrl": "https://barvros.com",
+  "baseUrl": "https://barvros.github.io/barvros",
   "language": "tr-TR",
-  "contactEmail": "iletisim@barvros.com",
+  "contactEmail": "barbarospiroglu@gmail.com",
   "newsletter": {
     "action": "",
     "fieldName": "email",
-    "fallbackEmail": "bulten@barvros.com"
+    "fallbackEmail": "barbarospiroglu@gmail.com"
   },
   "ads": {
     "enabled": false,
@@ -25,5 +25,6 @@
     "linkedin": "",
     "instagram": "",
     "youtube": ""
-  }
+  },
+  "googleSiteVerification": ""
 }

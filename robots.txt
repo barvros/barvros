@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /tools/
 
-Sitemap: https://barvros.com/sitemap.xml
+Sitemap: https://barvros.github.io/barvros/sitemap.xml
