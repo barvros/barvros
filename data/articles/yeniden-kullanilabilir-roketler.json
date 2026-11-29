@@ -1,0 +1,55 @@
+{
+  "slug": "yeniden-kullanilabilir-roketler",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Uzay çağının ilk altmış yılında roketler büyük ölçüde tek kullanımlıktı: Her fırlatmada milyonlarca dolarlık donanım okyanusa düşüyor ya da atmosferde yanıyordu. Bu tablo, kademelerin geri kazanılmasıyla değişmeye başladı."
+    },
+    {
+      "type": "h2",
+      "text": "Dönüm noktası"
+    },
+    {
+      "type": "p",
+      "text": "21 Aralık 2015’te SpaceX’in Falcon 9 roketinin birinci kademesi, bir yörünge fırlatmasının ardından Cape Canaveral’daki iniş alanına dikey olarak indi. Mart 2017’de ise daha önce uçmuş bir birinci kademe, ticari bir uyduyu yörüngeye taşıyarak ikinci kez kullanıldı."
+    },
+    {
+      "type": "h2",
+      "text": "Neden bu kadar zor?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Hız:** Birinci kademe ayrıldığında saatte binlerce kilometre hızla ilerler; geri dönmek için motorlarını yeniden ateşlemesi gerekir.",
+        "**Isı ve aerodinamik:** Atmosfere giriş sırasında yapı yüksek ısıya ve basınca dayanmalıdır.",
+        "**Hassas kontrol:** İniş, ızgara kanatçıklar ve motor itki yönlendirmesiyle santimetrelere varan hassasiyet ister.",
+        "**Yakıt payı:** Dönüş için ayrılan yakıt, taşınabilecek yük miktarını azaltır."
+      ]
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/yeniden-kullanilabilir-roketler-2.jpg",
+      "alt": "Yukarı doğru yükselen ve aşağı doğru kıvrılan iki ışık yayı",
+      "caption": "Temsili görsel: Birinci kademe ayrıldıktan sonra geri dönüş manevrası yapar."
+    },
+    {
+      "type": "h2",
+      "text": "Ekonomik etkiler"
+    },
+    {
+      "type": "p",
+      "text": "Yeniden kullanılabilirlik, fırlatma sıklığını artırdı ve büyük uydu takımyıldızları gibi yeni iş modellerinin önünü açtı. Bugün başka şirketler ve ajanslar da yeniden kullanılabilir fırlatma sistemleri üzerinde çalışıyor."
+    },
+    {
+      "type": "p",
+      "text": "Yine de her yeniden kullanımın bir bakım ve yenileme maliyeti var. Gerçek tasarrufun ölçüsü, bir kademenin kaç kez ve ne kadar hızlı yeniden uçabildiğine bağlı."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Falcon 9",
+      "url": "https://www.spacex.com/vehicles/falcon-9/",
+      "publisher": "SpaceX"
+    }
+  ]
+}

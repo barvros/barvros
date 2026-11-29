@@ -1,0 +1,55 @@
+{
+  "slug": "sehirlerin-dijital-ikizleri",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "**Dijital ikiz**, fiziksel bir nesnenin, sürecin ya da sistemin güncel verilerle beslenen sanal bir kopyasıdır. Kavram ilk olarak üretim ve havacılık gibi alanlarda yaygınlaştı; bugün şehir ölçeğinde de uygulanıyor."
+    },
+    {
+      "type": "h2",
+      "text": "Bir şehir ikizinde neler bulunur?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Binaların, yolların ve yeşil alanların üç boyutlu modelleri",
+        "Trafik, toplu taşıma ve hava kalitesi sensörlerinden gelen veriler",
+        "Su, enerji ve kanalizasyon gibi yer altı altyapı katmanları",
+        "Nüfus ve hareketlilik verileri (anonimleştirilmiş olarak)"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ne işe yarar?"
+    },
+    {
+      "type": "p",
+      "text": "Planlamacılar yeni bir metro hattının trafik üzerindeki etkisini, yüksek bir binanın çevresine düşüreceği gölgeyi ya da şiddetli bir yağışta hangi sokakların su baskını riski taşıdığını sanal ortamda test edebilir. Böylece maliyetli hatalar daha inşaat başlamadan fark edilebilir."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/sehirlerin-dijital-ikizleri-2.jpg",
+      "alt": "Izgara üzerinde yükselen farklı yükseklikte bloklardan oluşan soyut şehir modeli",
+      "caption": "Temsili görsel: Dijital ikizler, farklı senaryoların etkisini önceden görmeyi sağlar."
+    },
+    {
+      "type": "h2",
+      "text": "Gizlilik ve yönetişim"
+    },
+    {
+      "type": "p",
+      "text": "Şehir ölçeğinde veri toplamak önemli sorular doğuruyor: Hangi veriler toplanıyor, kim erişebiliyor, ne kadar süre saklanıyor? Başarılı projelerin ortak noktası, veri yönetişimini en baştan tasarlamak ve vatandaşlara şeffaf bilgi sunmak."
+    },
+    {
+      "type": "callout",
+      "text": "Bu yazı, kavramı tanıtan bir açıklayıcı içeriktir. Belirli bir şehir projesine ilişkin rakamlar için ilgili belediyenin resmî kaynaklarına başvurun."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Digital twin — kavram açıklaması",
+      "url": "https://en.wikipedia.org/wiki/Digital_twin",
+      "publisher": "Wikipedia"
+    }
+  ]
+}

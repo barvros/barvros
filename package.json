@@ -1,0 +1,6 @@
+{
+  "name": "barvros",
+  "private": true,
+  "type": "module",
+  "description": "BARVROS statik dijital dergi. Bu dosya yalnızca tools/build.mjs için Node.js ayarıdır; site çalışması için gerekli değildir."
+}

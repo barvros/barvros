@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yönetim Paneli | BARVROS</title>
+<!-- Bu sayfa arama motorlarına kapalıdır ve sitenin menülerinde yer almaz. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' data: blob: https:; style-src 'self' 'unsafe-inline'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="theme-color" content="#050912">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin" data-page="admin">
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header">
+  <div class="container header-bar">
+    <a class="logo" href="index.html">BARVROS<span class="logo-dot" aria-hidden="true"></span></a>
+    <span class="admin-badge">Yönetim Paneli</span>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="index.html" target="_blank" rel="noopener">Siteyi aç</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="container admin-main">
+  <noscript><p class="notice">Yönetim paneli JavaScript gerektirir.</p></noscript>
+
+  <!-- ================= GİRİŞ ================= -->
+  <section id="view-login" class="admin-card login-card" aria-labelledby="login-h">
+    <h1 id="login-h">Yönetim paneline giriş</h1>
+    <p class="muted">Bu panel, sitenizin dosyalarının bulunduğu GitHub deposuna doğrudan yazar. Kimliğinizi GitHub doğrular; bu yüzden şifre yerine GitHub’dan alacağınız <strong>erişim anahtarını (token)</strong> kullanırsınız. Nasıl alınacağı kullanım kılavuzunun 4. bölümünde adım adım anlatılmıştır.</p>
+    <form id="login-form" class="form-grid" autocomplete="off" novalidate>
+      <div class="row">
+        <div class="field"><label for="l-owner">GitHub kullanıcı adınız</label><input class="input" id="l-owner" name="owner" placeholder="ornek: ahmetyilmaz" autocapitalize="off" spellcheck="false" required></div>
+        <div class="field"><label for="l-repo">Depo adı</label><input class="input" id="l-repo" name="repo" placeholder="barvros" autocapitalize="off" spellcheck="false" required></div>
+      </div>
+      <div class="field">
+        <label for="l-token">Erişim anahtarı (token)</label>
+        <input class="input" id="l-token" name="token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false" required>
+        <p class="form-note">Anahtar bu tarayıcıda tutulur ve yalnızca GitHub’a (api.github.com) gönderilir. Kimseyle paylaşmayın. Yeni anahtar: <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → yeni erişim anahtarı</a></p>
+      </div>
+      <details class="admin-details">
+        <summary>Gelişmiş: dal (branch) adı</summary>
+        <div class="field"><label for="l-branch">Dal adı</label><input class="input" id="l-branch" name="branch" placeholder="Boş bırakın (otomatik: main)" autocapitalize="off" spellcheck="false"></div>
+      </details>
+      <label class="check"><input type="checkbox" name="remember"> Bu bilgisayarda beni hatırla <span class="muted">(yalnızca kişisel bilgisayarınızda işaretleyin)</span></label>
+      <div><button class="btn" type="submit" data-busy-disable>Bağlan</button></div>
+    </form>
+  </section>
+
+  <!-- ================= PANEL ================= -->
+  <section id="view-app" hidden>
+    <div class="admin-topbar">
+      <nav class="tabs admin-tabs" aria-label="Panel bölümleri">
+        <button type="button" class="tab" data-tab="list">Haberler</button>
+        <button type="button" class="tab" data-tab="new">+ Yeni haber</button>
+        <button type="button" class="tab" data-tab="settings">Site ayarları</button>
+      </nav>
+      <div class="admin-userbar">
+        <span id="admin-user" class="muted"></span>
+        <button type="button" class="btn btn-ghost btn-sm" id="logout-btn">Çıkış</button>
+      </div>
+    </div>
+
+    <div id="base-warning" class="placeholder-note" role="note" hidden>
+      <strong>Site adresiniz henüz ayarlanmadı.</strong> Google’ın sitenizi doğru tanıması için “Site ayarları” bölümünden adresinizi kaydedin.
+      <button type="button" class="btn btn-sm" id="goto-settings">Şimdi ayarla</button>
+    </div>
+
+    <!-- Haber listesi -->
+    <section id="panel-list" aria-labelledby="list-h">
+      <div class="admin-head">
+        <h1 id="list-h">Haberler</h1>
+        <div class="admin-head-actions">
+          <label class="visually-hidden" for="list-search">Haberlerde ara</label>
+          <input class="input" id="list-search" type="search" placeholder="Başlıkta ara…">
+          <button type="button" class="btn" data-tab="new">+ Yeni haber</button>
+        </div>
+      </div>
+      <p class="muted" id="list-count"></p>
+      <div class="table-wrap">
+        <table class="admin-table">
+          <thead><tr><th class="col-img"><span class="visually-hidden">Görsel</span></th><th>Başlık</th><th>Kategori</th><th>Yayın tarihi</th><th><span class="visually-hidden">İşlemler</span></th></tr></thead>
+          <tbody id="article-rows"></tbody>
+        </table>
+      </div>
+      <p><button type="button" class="btn btn-ghost btn-sm btn-danger" id="demo-bulk" data-busy-disable hidden>Tüm “Örnek” haberleri sil</button></p>
+    </section>
+
+    <!-- Haber editörü -->
+    <section id="panel-editor" aria-labelledby="editor-title" hidden>
+      <div class="admin-head"><h1 id="editor-title">Yeni haber</h1></div>
+      <div id="editor-errors" class="admin-errors" role="alert" hidden></div>
+      <form id="editor-form" class="editor" novalidate>
+        <fieldset class="admin-card">
+          <legend>1. Başlık ve özet</legend>
+          <div class="field">
+            <label for="e-title">Başlık *</label>
+            <input class="input" id="e-title" name="title" maxlength="140" required>
+            <p class="form-note" id="title-count">0/140</p>
+          </div>
+          <div class="field">
+            <label for="e-slug">Haber adresi (slug) *</label>
+            <input class="input" id="e-slug" name="slug" autocapitalize="off" spellcheck="false" required>
+            <p class="form-note" id="slug-help"></p>
+          </div>
+          <div class="field">
+            <label for="e-summary">Kısa açıklama (spot) *</label>
+            <textarea class="textarea short" id="e-summary" name="summary" rows="3" required></textarea>
+            <p class="form-note" id="summary-count"></p>
+          </div>
+        </fieldset>
+
+        <fieldset class="admin-card">
+          <legend>2. Kategori, yazar ve tarih</legend>
+          <div class="row3">
+            <div class="field"><label for="e-cat">Kategori *</label><select class="select" id="e-cat" name="category" required></select></div>
+            <div class="field"><label for="e-author">Yazar *</label><select class="select" id="e-author" name="author" required></select></div>
+            <div class="field"><label for="e-date">Yayın tarihi ve saati *</label><input class="input" id="e-date" name="date" type="datetime-local" required></div>
+          </div>
+          <p class="form-note">İleri bir tarih seçerseniz haber o saate kadar sitede görünmez (zamanlanmış yayın). Saatler Türkiye saatidir.</p>
+          <label class="check" id="updated-wrap" hidden><input type="checkbox" name="markUpdated" checked> Habere “Güncelleme” tarihi ekle (önemli bir düzeltme yaptıysanız işaretli bırakın)</label>
+          <div class="field"><label for="e-tags">Etiketler</label><input class="input" id="e-tags" name="tags" placeholder="virgülle ayırın: yapay zekâ, robotik, OpenAI"></div>
+        </fieldset>
+
+        <fieldset class="admin-card">
+          <legend>3. Ana sayfada nerede görünsün?</legend>
+          <p class="form-note mt-0">Hiçbirini işaretlemezseniz haber “En Son Haberler” bölümünün başında görünür.</p>
+          <div class="checks">
+            <label class="check"><input type="checkbox" name="featured"> Manşete al (ana sayfadaki büyük alan)</label>
+            <label class="check"><input type="checkbox" name="editorsPick"> Editörün Seçtikleri</label>
+            <label class="check"><input type="checkbox" name="special"> Özel Dosya (kapsamlı analiz)</label>
+            <label class="check"><input type="checkbox" name="demo"> Örnek (demo) içerik</label>
+          </div>
+          <div class="field narrow"><label for="e-pop">Popülerlik puanı</label><input class="input" id="e-pop" name="popularity" type="number" min="0" max="100000" step="1"><p class="form-note">“En Çok Okunanlar” sıralaması bu sayıya göre yapılır. Okunma sayısını analitik aracınızdan bakıp yazabilirsiniz; bilmiyorsanız 0 bırakın.</p></div>
+        </fieldset>
+
+        <fieldset class="admin-card">
+          <legend>4. Kapak fotoğrafı</legend>
+          <div class="cover-row">
+            <div class="cover-box">
+              <img id="cover-preview" alt="Kapak önizlemesi" hidden>
+              <p id="cover-empty" class="muted">Henüz görsel seçilmedi</p>
+            </div>
+            <div class="cover-fields">
+              <div class="field">
+                <label for="e-cover" class="btn btn-ghost btn-sm file-btn">Bilgisayardan görsel seç</label>
+                <input class="visually-hidden" id="e-cover" name="cover" type="file" accept="image/jpeg,image/png,image/webp">
+                <p class="form-note" id="cover-info">Yatay görsel önerilir (en az 1200 piksel genişlik). Görsel otomatik olarak küçültülür. Yalnızca kullanım hakkına sahip olduğunuz görselleri yükleyin.</p>
+              </div>
+              <div class="field"><label for="e-alt">Görsel açıklaması (alt metin) *</label><input class="input" id="e-alt" name="imageAlt" placeholder="Görselde ne olduğunu bir cümleyle anlatın"></div>
+              <div class="field"><label for="e-cap">Görsel altı yazısı / fotoğraf kaynağı</label><input class="input" id="e-cap" name="imageCaption" placeholder="Örn: Fırlatma anı · Fotoğraf: NASA"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="admin-card">
+          <legend>5. Haber metni *</legend>
+          <div class="toolbar" role="toolbar" aria-label="Metin araçları">
+            <button type="button" class="btn btn-ghost btn-sm" data-snippet="h2">Ara başlık</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-snippet="list">Madde listesi</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-snippet="olist">Numaralı liste</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-snippet="quote">Alıntı</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-snippet="callout">Not kutusu</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-snippet="link">Bağlantı</button>
+            <label for="inline-image" class="btn btn-ghost btn-sm file-btn">Görsel ekle</label>
+            <input class="visually-hidden" id="inline-image" type="file" accept="image/jpeg,image/png,image/webp">
+          </div>
+          <label class="visually-hidden" for="e-body">Haber metni</label>
+          <textarea class="textarea body-area" id="e-body" name="body" rows="18" placeholder="Paragraflar arasında bir satır boşluk bırakın.&#10;&#10;## Ara başlık&#10;&#10;Paragraf metni…"></textarea>
+          <details class="admin-details">
+            <summary>Yazım kuralları (tıklayın)</summary>
+            <table class="cheat">
+              <tr><th>Yazdığınız</th><th>Sitede görünen</th></tr>
+              <tr><td>Paragraflar arasında boş satır</td><td>Ayrı paragraflar</td></tr>
+              <tr><td><code>## Ara başlık</code></td><td>Ara başlık (İçindekiler’e eklenir)</td></tr>
+              <tr><td><code>- madde</code></td><td>Madde işaretli liste</td></tr>
+              <tr><td><code>1. adım</code></td><td>Numaralı liste</td></tr>
+              <tr><td><code>&gt; alıntı</code> ve <code>&gt; — Kişi</code></td><td>Alıntı ve sahibi</td></tr>
+              <tr><td><code>!! not</code></td><td>Vurgulu not kutusu</td></tr>
+              <tr><td><code>**kalın**</code> · <code>*italik*</code></td><td><strong>kalın</strong> · <em>italik</em></td></tr>
+              <tr><td><code>[metin](https://adres)</code></td><td>Bağlantı</td></tr>
+              <tr><td><code>![açıklama](adres) Alt yazı</code></td><td>Görsel (“Görsel ekle” düğmesi bunu kendisi yazar)</td></tr>
+            </table>
+          </details>
+        </fieldset>
+
+        <fieldset class="admin-card">
+          <legend>6. Kaynaklar *</legend>
+          <label for="e-sources">Her satıra bir kaynak: <code>Başlık | https://adres | Yayıncı</code></label>
+          <textarea class="textarea short" id="e-sources" name="sources" rows="4" placeholder="NASA duyurusu | https://www.nasa.gov/... | NASA"></textarea>
+        </fieldset>
+
+        <div class="editor-actions">
+          <button type="button" class="btn btn-ghost" id="cancel-btn">Vazgeç</button>
+          <button type="button" class="btn btn-ghost" id="preview-btn">Önizle</button>
+          <button type="submit" class="btn" id="save-btn" data-busy-disable>Yayımla</button>
+        </div>
+      </form>
+
+      <section id="preview" class="admin-card preview" aria-label="Önizleme" hidden>
+        <p class="eyebrow">Önizleme — henüz kaydedilmedi</p>
+        <div id="preview-body"></div>
+      </section>
+    </section>
+
+    <!-- Site ayarları -->
+    <section id="panel-settings" aria-labelledby="settings-h" hidden>
+      <div class="admin-head"><h1 id="settings-h">Site ayarları</h1></div>
+      <form id="settings-form" class="form-grid admin-card wide" novalidate>
+        <div class="field">
+          <label for="s-base">Sitenizin adresi *</label>
+          <input class="input" id="s-base" name="baseUrl" placeholder="https://kullaniciadi.github.io/barvros" spellcheck="false">
+          <p class="form-note">Bu panelin açık olduğu adrese göre tahmin: <code id="detected-base"></code> <button type="button" class="btn btn-ghost btn-sm" id="use-detected">Bunu kullan</button></p>
+          <p class="form-note">Kaydettiğinizde tüm sayfalardaki Google ve sosyal medya etiketleri ile site haritası bu adrese göre otomatik güncellenir.</p>
+        </div>
+        <div class="field">
+          <label for="s-gsc">Google Search Console doğrulama kodu</label>
+          <input class="input" id="s-gsc" name="googleVerification" placeholder="Search Console’daki “HTML etiketi” kodunu veya etiketin tamamını yapıştırın" spellcheck="false">
+          <p class="form-note">Kılavuzun 9. bölümüne bakın. Kaydedince ana sayfaya otomatik eklenir.</p>
+        </div>
+        <div class="row">
+          <div class="field"><label for="s-email">İletişim e-postası</label><input class="input" id="s-email" name="contactEmail" type="email"></div>
+          <div class="field"><label for="s-nlmail">Bülten talepleri e-postası</label><input class="input" id="s-nlmail" name="newsletterEmail" type="email"></div>
+        </div>
+        <div class="field">
+          <label for="s-nl">Bülten sağlayıcısı form adresi (isteğe bağlı)</label>
+          <input class="input" id="s-nl" name="newsletterAction" placeholder="https://… (Buttondown, MailerLite vb. size verir)" spellcheck="false">
+          <p class="form-note">Boş bırakılırsa bülten formu, abonelik talebini ziyaretçinin e-posta uygulamasında hazırlar.</p>
+        </div>
+        <div><button class="btn" type="submit" data-busy-disable>Ayarları kaydet</button></div>
+      </form>
+    </section>
+  </section>
+</main>
+
+<div id="admin-toast" class="admin-toast" role="status" aria-live="polite" hidden></div>
+<div id="admin-busy" class="admin-busy" hidden><div class="admin-busy-box" role="status" aria-live="assertive"><span class="spinner" aria-hidden="true"></span><span id="admin-busy-label">Kaydediliyor…</span></div></div>
+
+<dialog id="confirm-dialog" class="admin-dialog" aria-labelledby="confirm-title">
+  <form method="dialog">
+    <h2 id="confirm-title">Emin misiniz?</h2>
+    <p id="confirm-message"></p>
+    <div class="editor-actions">
+      <button class="btn btn-ghost" value="cancel">Vazgeç</button>
+      <button class="btn btn-danger-solid" value="ok" id="confirm-ok">Evet, sil</button>
+    </div>
+  </form>
+</dialog>
+
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

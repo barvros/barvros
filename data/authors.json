@@ -1,0 +1,30 @@
+[
+  {
+    "id": "editor-masasi",
+    "name": "BARVROS Editör Masası",
+    "role": "Genel Yayın Koordinasyonu",
+    "bio": "Yayın akışını, editoryal standartları ve doğrulama süreçlerini yürüten masa. Bu profil örnektir; kendi genel yayın yönetmeninizin adı, fotoğrafı ve özgeçmişiyle değiştirin.",
+    "email": "editor@barvros.com"
+  },
+  {
+    "id": "teknoloji-masasi",
+    "name": "Teknoloji Masası",
+    "role": "Yapay Zekâ, Yazılım, Donanım ve Siber Güvenlik",
+    "bio": "Yapay zekâ araştırmalarını, yazılım ekosistemini, yonga tasarımını ve güvenlik standartlarını takip eden masa. Örnek profil; gerçek yazar bilgileriyle güncelleyin.",
+    "email": "teknoloji@barvros.com"
+  },
+  {
+    "id": "bilim-masasi",
+    "name": "Bilim ve Uzay Masası",
+    "role": "Bilim, Biyoteknoloji, Uzay ve Astronomi",
+    "bio": "Hakemli yayınları, ajans duyurularını ve görev verilerini birincil kaynaklardan izleyen masa. Örnek profil; gerçek yazar bilgileriyle güncelleyin.",
+    "email": "bilim@barvros.com"
+  },
+  {
+    "id": "gelecek-masasi",
+    "name": "Gelecek ve Mobilite Masası",
+    "role": "Akıllı Şehirler, Otomotiv ve Ulaşım",
+    "bio": "Şehir teknolojilerini, elektrikli ve otonom araçları, düzenleyici çerçeveleri inceleyen masa. Örnek profil; gerçek yazar bilgileriyle güncelleyin.",
+    "email": "gelecek@barvros.com"
+  }
+]

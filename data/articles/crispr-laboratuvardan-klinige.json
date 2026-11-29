@@ -1,0 +1,67 @@
+{
+  "slug": "crispr-laboratuvardan-klinige",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Bir zamanlar bilimkurgu gibi görünen “genleri düzenleyerek hastalık tedavi etmek” fikri, artık klinikte karşılığı olan bir gerçek. Bu dönüşümün merkezinde **CRISPR-Cas9** adlı moleküler araç duruyor."
+    },
+    {
+      "type": "h2",
+      "text": "Bakterilerin savunma sisteminden genetik makasa"
+    },
+    {
+      "type": "p",
+      "text": "CRISPR aslında bakterilerin virüslere karşı geliştirdiği bir bağışıklık sisteminin parçası. Emmanuelle Charpentier ve Jennifer Doudna, bu sistemin programlanabilir bir “genetik makas” olarak kullanılabileceğini gösterdi ve bu çalışmayla [2020 Nobel Kimya Ödülü’nü](https://www.nobelprize.org/prizes/chemistry/2020/summary/) paylaştı."
+    },
+    {
+      "type": "p",
+      "text": "Yöntemin temel mantığı basittir: Bir kılavuz RNA, Cas9 enzimini DNA üzerindeki hedef diziye götürür; enzim DNA’yı o noktada keser ve hücrenin kendi onarım mekanizmaları devreye girer."
+    },
+    {
+      "type": "h2",
+      "text": "İlk onaylı CRISPR tedavisi"
+    },
+    {
+      "type": "p",
+      "text": "ABD Gıda ve İlaç Dairesi (FDA), 8 Aralık 2023’te orak hücre hastalığı için iki hücre temelli gen tedavisini onayladı. Bunlardan **Casgevy**, FDA tarafından onaylanan ilk CRISPR temelli tedavi oldu. Onay, 12 yaş ve üzeri, tekrarlayan vazo-oklüzif kriz öyküsü olan hastaları kapsıyor."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/crispr-laboratuvardan-klinige-2.jpg",
+      "alt": "Hücre ve molekül biçimlerini çağrıştıran yuvarlak soyut şekiller",
+      "caption": "Temsili görsel: Tedavide hastanın kendi kök hücreleri vücut dışında düzenlenip geri verilir."
+    },
+    {
+      "type": "p",
+      "text": "Tedavide hastanın kan kök hücreleri alınıyor, laboratuvarda düzenleniyor ve kemoterapi sonrasında tek seferlik bir infüzyonla hastaya geri veriliyor. Düzenleme, fetal hemoglobin üretimini artırarak kırmızı kan hücrelerinin orak biçimini almasını engellemeyi hedefliyor."
+    },
+    {
+      "type": "h2",
+      "text": "Açık sorular"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Erişim ve maliyet:** Kişiye özel üretim süreci uzun ve pahalı; tedavinin kaç hastaya ulaşabileceği önemli bir soru.",
+        "**Uzun vadeli güvenlik:** Hedef dışı kesimler ve uzun dönem etkiler yakından izlenmeye devam ediyor.",
+        "**Etik sınırlar:** Vücut hücreleri (somatik) üzerindeki tedaviler ile kalıtsal değişikliklere yol açabilecek embriyo düzenlemesi arasındaki çizgi, bilim insanlarının ve düzenleyicilerin gündeminde."
+      ]
+    },
+    {
+      "type": "callout",
+      "text": "Bu yazı genel bilgilendirme amaçlıdır; tıbbi tavsiye yerine geçmez. Tedavi seçenekleri için hekiminize danışın."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Nobel Prize in Chemistry 2020 — Summary",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2020/summary/",
+      "publisher": "NobelPrize.org"
+    },
+    {
+      "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "publisher": "U.S. FDA"
+    }
+  ]
+}

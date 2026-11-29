@@ -1,0 +1,68 @@
+{
+  "slug": "james-webb-erken-evren",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "James Webb Uzay Teleskobu (JWST), NASA, Avrupa Uzay Ajansı (ESA) ve Kanada Uzay Ajansı (CSA) ortaklığıyla geliştirilen ve bugüne kadar uzaya gönderilmiş en büyük bilim teleskobu. 25 Aralık 2021’de Fransız Guyanası’ndaki Kourou’dan bir Ariane 5 roketiyle fırlatıldı."
+    },
+    {
+      "type": "h2",
+      "text": "Neden kızılötesi?"
+    },
+    {
+      "type": "p",
+      "text": "Evren genişledikçe çok uzaktaki galaksilerden gelen ışık daha uzun dalga boylarına doğru gerilir; buna **kırmızıya kayma** denir. İlk galaksilerin yaydığı görünür ışık, bize ulaştığında kızılötesine kaymış olur. Webb’in kızılötesine odaklanması bu yüzden kritik: Toz bulutlarının ardındaki yıldız oluşum bölgelerini görmeyi de mümkün kılıyor."
+    },
+    {
+      "type": "h2",
+      "text": "Katlanarak uzaya giden ayna"
+    },
+    {
+      "type": "p",
+      "text": "Webb’in birincil aynası yaklaşık 6,5 metre çapında ve altın kaplı 18 altıgen segmentten oluşuyor. Bu boyuttaki bir ayna roket burnuna sığmadığı için katlanmış hâlde fırlatıldı ve uzayda adım adım açıldı."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/james-webb-erken-evren-2.jpg",
+      "alt": "Bal peteği düzeninde dizilmiş altıgenlerden oluşan soyut ayna temsili",
+      "caption": "Temsili görsel: Birincil ayna 18 altıgen segmentten oluşur."
+    },
+    {
+      "type": "p",
+      "text": "Kızılötesi gözlem için cihazların çok soğuk tutulması gerekir. Tenis kortu büyüklüğündeki beş katmanlı güneş kalkanı, Güneş’ten, Dünya’dan ve Ay’dan gelen ısıyı engelleyerek teleskobun soğuk tarafını korur."
+    },
+    {
+      "type": "h2",
+      "text": "1,5 milyon kilometre ötede"
+    },
+    {
+      "type": "p",
+      "text": "Webb, Dünya’nın yörüngesinde değil; Güneş–Dünya sisteminin ikinci Lagrange noktası (L2) çevresinde, Dünya’dan yaklaşık 1,5 milyon kilometre uzakta konumlanıyor. Bu konum, güneş kalkanının tüm sıcak kaynakları aynı yönde tutmasına izin veriyor."
+    },
+    {
+      "type": "h2",
+      "text": "Bilimsel hedefler"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Evrendeki ilk yıldız ve galaksilerin oluşumunu incelemek",
+        "Galaksilerin zaman içinde nasıl evrildiğini anlamak",
+        "Yıldızların ve gezegen sistemlerinin doğumunu gözlemlemek",
+        "Ötegezegenlerin atmosferlerini analiz etmek"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Webb Mission Overview",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "publisher": "NASA Science"
+    },
+    {
+      "title": "Webb — ESA Science & Exploration",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb",
+      "publisher": "ESA"
+    }
+  ]
+}

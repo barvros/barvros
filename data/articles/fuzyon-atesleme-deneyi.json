@@ -1,0 +1,63 @@
+{
+  "slug": "fuzyon-atesleme-deneyi",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Füzyon, hafif atom çekirdeklerinin birleşerek daha ağır bir çekirdek oluşturması ve bu sırada enerji açığa çıkarmasıdır. Güneş’in enerjisinin kaynağı olan bu süreci Dünya’da kontrollü biçimde gerçekleştirmek, onlarca yıldır bilimin en zorlu hedeflerinden biri."
+    },
+    {
+      "type": "h2",
+      "text": "Deneyde ne oldu?"
+    },
+    {
+      "type": "p",
+      "text": "ABD’deki Lawrence Livermore Ulusal Laboratuvarı’na bağlı Ulusal Ateşleme Tesisi (NIF), 5 Aralık 2022’de 192 lazer ışınıyla küçük bir döteryum-trityum yakıt kapsülüne **2,05 megajul** enerji gönderdi. Deney, **yaklaşık 3,15 megajul** füzyon enerjisi üretti."
+    },
+    {
+      "type": "p",
+      "text": "Bu, hedefe verilen enerjiden daha fazla füzyon enerjisi elde edilen ilk kontrollü laboratuvar deneyi olarak kayıtlara geçti ve “ateşleme” (ignition) olarak adlandırıldı."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/fuzyon-atesleme-deneyi-2.jpg",
+      "alt": "Bir merkeze odaklanan çok sayıda ışın çizgisi",
+      "caption": "Temsili görsel: Lazer ışınları, yakıt kapsülünü saran küçük bir silindire odaklanır."
+    },
+    {
+      "type": "h2",
+      "text": "Neyi kanıtlamadı?"
+    },
+    {
+      "type": "p",
+      "text": "Burada önemli bir ayrım var: 2,05 megajul, yalnızca hedefe *ulaşan* lazer enerjisi. Lazerleri çalıştırmak için şebekeden çekilen elektrik enerjisi bunun çok üzerinde. Yani deney, bilimsel bir eşiği aştı; ancak tesisin bütününde net enerji üretimi ya da elektrik santrali anlamına gelmiyor."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Ticari bir santral için deneylerin saniyede birçok kez tekrarlanabilmesi gerekir.",
+        "Yakıt kapsüllerinin ucuz ve seri üretilebilir olması gerekir.",
+        "Üretilen enerjinin elektriğe verimli biçimde dönüştürülmesi gerekir."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Neden yine de önemli?"
+    },
+    {
+      "type": "p",
+      "text": "On yıllardır teorik olarak öngörülen bir eşiğin deneysel olarak aşılması, eylemsizlikli hapsetme füzyonunun temel fiziğinin doğru anlaşıldığını gösteriyor. Bu, alandaki araştırmalar için önemli bir referans noktası."
+    }
+  ],
+  "sources": [
+    {
+      "title": "National Ignition Facility & Photon Science",
+      "url": "https://lasers.llnl.gov/",
+      "publisher": "Lawrence Livermore National Laboratory"
+    },
+    {
+      "title": "LLNL’s breakthrough ignition experiment highlighted in Physical Review Letters",
+      "url": "https://lasers.llnl.gov/news/llnls-breakthrough-ignition-experiment-highlighted-in-physical-review-letters",
+      "publisher": "LLNL"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "otonom-surus-seviyeleri-rehberi",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "“Otonom araç” ifadesi, şeritte kalma yardımından direksiyonsuz robotaksilere kadar çok farklı teknolojiler için kullanılıyor. Bu karmaşayı gidermek için en yaygın başvurulan çerçeve, SAE International’ın **J3016** standardında tanımlanan sürüş otomasyonu seviyeleri."
+    },
+    {
+      "type": "h2",
+      "text": "Seviyeler bir bakışta"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Seviye 0 — Otomasyon yok:** Uyarı sistemleri olabilir, ancak sürüşü tamamen insan yapar.",
+        "**Seviye 1 — Sürücü desteği:** Sistem direksiyon *veya* hız kontrolünden birinde yardımcı olur (ör. adaptif hız sabitleyici).",
+        "**Seviye 2 — Kısmi otomasyon:** Sistem direksiyon *ve* hız kontrolünü birlikte yapabilir; ancak sürücü sürekli gözetim yapmak zorundadır.",
+        "**Seviye 3 — Koşullu otomasyon:** Belirli koşullarda sistem sürüşü üstlenir; sürücü, sistem talep ettiğinde kontrolü devralmaya hazır olmalıdır.",
+        "**Seviye 4 — Yüksek otomasyon:** Tanımlı bir çalışma alanında (ör. belirli bir şehir bölgesi) insan müdahalesine gerek kalmaz.",
+        "**Seviye 5 — Tam otomasyon:** Her koşulda, her yerde insan sürücüye gerek olmadan sürüş."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Kritik eşik: Seviye 2 ile 3 arası"
+    },
+    {
+      "type": "p",
+      "text": "Bugün yollardaki gelişmiş sürücü destek sistemlerinin büyük çoğunluğu seviye 2’dedir. Bu sistemler ne kadar yetenekli görünürse görünsün, sürüşün sorumluluğu sürücüdedir. Seviye 3’te ise sistem etkinken dinamik sürüş görevini sistem üstlenir; bu da hukuki ve sigorta açısından önemli bir fark yaratır."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/otonom-surus-seviyeleri-rehberi-2.jpg",
+      "alt": "Yükselen basamakları andıran altı soyut sütun",
+      "caption": "Temsili görsel: SAE seviyeleri, insan ile sistem arasındaki görev paylaşımını tanımlar."
+    },
+    {
+      "type": "callout",
+      "text": "Güvenlik notu: Aracınızın sürücü destek sisteminin hangi seviyede olduğunu kullanım kılavuzundan öğrenin. Seviye 2 sistemlerde dikkatinizi yoldan ayırmamanız gerekir."
+    },
+    {
+      "type": "h2",
+      "text": "Pazarlama isimlerine dikkat"
+    },
+    {
+      "type": "p",
+      "text": "Üreticiler sistemlerine çarpıcı ticari adlar verebiliyor. Bir özelliğin gerçekte ne yaptığını anlamak için adına değil, kullanım kılavuzunda tanımlanan sınırlarına ve sürücüden beklenen sorumluluğa bakmak gerekiyor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "J3016: Taxonomy and Definitions for Terms Related to Driving Automation Systems",
+      "url": "https://www.sae.org/standards/content/j3016_202104/",
+      "publisher": "SAE International"
+    }
+  ]
+}

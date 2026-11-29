@@ -1,0 +1,63 @@
+{
+  "slug": "linux-cekirdeginde-rust",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Linux çekirdeği, 1991’den bu yana ağırlıklı olarak C diliyle geliştiriliyor. Aralık 2022’de yayımlanan Linux 6.1 sürümüyle birlikte çekirdeğe ilk kez **Rust** programlama dili için temel destek eklendi."
+    },
+    {
+      "type": "h2",
+      "text": "Bellek güvenliği sorunu"
+    },
+    {
+      "type": "p",
+      "text": "C ve C++ gibi diller, belleği programcının yönetmesine izin verir. Bu esneklik yüksek performans sağlar ama aynı zamanda serbest bırakılmış belleğe erişim (use-after-free) veya tampon taşması gibi hatalara kapı açar. Bu hatalar, güvenlik açıklarının önemli bir bölümünün kaynağıdır."
+    },
+    {
+      "type": "p",
+      "text": "Chromium projesinin yayımladığı analize göre, projedeki ciddi güvenlik hatalarının yaklaşık yüzde 70’i bellek güvenliği sorunlarından kaynaklanıyor. Benzer oranlar başka büyük yazılım projelerinde de raporlandı."
+    },
+    {
+      "type": "h2",
+      "text": "Rust ne vaat ediyor?"
+    },
+    {
+      "type": "p",
+      "text": "Rust, **sahiplik** (ownership) ve **ödünç alma** (borrowing) kurallarıyla, birçok bellek hatasını program daha derlenirken yakalamayı hedefliyor. Çöp toplayıcıya ihtiyaç duymadığı için sistem programlamaya uygun performansı korumaya çalışıyor."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/linux-cekirdeginde-rust-2.jpg",
+      "alt": "Birbirine kenetlenen dikdörtgen bloklardan oluşan soyut yapı",
+      "caption": "Temsili görsel: Rust, yeni sürücülerin daha güvenli biçimde yazılmasını hedefliyor."
+    },
+    {
+      "type": "h2",
+      "text": "Çekirdekteki ilerleme"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Rust desteği başlangıçta deneysel bir altyapı olarak eklendi; mevcut C kodunun yeniden yazılması hedeflenmiyor.",
+        "Öncelik, yeni sürücülerin ve alt sistemlerin Rust ile yazılabilmesi.",
+        "C ve Rust kodunun birlikte yaşaması, bakımcılar için yeni süreçler ve tartışmalar doğuruyor."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Geçiş hızlı olmayacak; ancak bellek güvenli dillerin sistem yazılımında daha fazla yer bulması, sektör genelinde güçlenen bir eğilim."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rust — The Linux Kernel documentation",
+      "url": "https://docs.kernel.org/rust/index.html",
+      "publisher": "kernel.org"
+    },
+    {
+      "title": "Memory Safety — The Chromium Projects",
+      "url": "https://www.chromium.org/Home/chromium-security/memory-safety/",
+      "publisher": "Chromium"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "kuantum-sonrasi-sifreleme-standartlari",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "İnternette bankacılıktan e-postaya kadar pek çok işlem, RSA ve eliptik eğri gibi açık anahtarlı şifreleme yöntemlerine dayanıyor. Bu yöntemlerin güvenliği, belirli matematik problemlerinin klasik bilgisayarlarla makul sürede çözülememesine bağlı. Yeterince güçlü bir kuantum bilgisayar ise bu varsayımı ortadan kaldırabilir."
+    },
+    {
+      "type": "h2",
+      "text": "Üç yeni federal standart"
+    },
+    {
+      "type": "p",
+      "text": "ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST), 13 Ağustos 2024’te kuantum sonrası kriptografi (PQC) programının ilk üç kesinleşmiş standardını yayımladı:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**FIPS 203 — ML-KEM:** Genel amaçlı şifreleme ve anahtar değişimi için birincil standart; CRYSTALS-Kyber algoritmasından türetildi.",
+        "**FIPS 204 — ML-DSA:** Dijital imzalar için birincil standart; CRYSTALS-Dilithium temelli.",
+        "**FIPS 205 — SLH-DSA:** Farklı bir matematiksel yaklaşıma (hash tabanlı) dayanan yedek dijital imza standardı; SPHINCS+ temelli."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Kafes (lattice) tabanlı problemler, bilinen kuantum algoritmalarıyla da verimli biçimde çözülemediği düşünülen matematiksel yapılara dayanıyor. Hash tabanlı imza ise farklı bir güvenlik varsayımıyla ikinci bir savunma hattı oluşturuyor."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/kuantum-sonrasi-sifreleme-standartlari-2.jpg",
+      "alt": "Düzenli noktalardan oluşan çok katmanlı kafes yapısı",
+      "caption": "Temsili görsel: Kafes tabanlı kriptografi, yüksek boyutlu nokta kafesleri üzerindeki zor problemlere dayanır."
+    },
+    {
+      "type": "h2",
+      "text": "“Şimdi topla, sonra çöz” tehdidi"
+    },
+    {
+      "type": "p",
+      "text": "Bugün şifreli olarak ele geçirilen veriler, yıllar sonra güçlü bir kuantum bilgisayarla çözülebilir. Sağlık kayıtları, devlet sırları veya uzun ömürlü ticari bilgiler gibi yıllarca gizli kalması gereken veriler için bu risk şimdiden geçerli. Bu yüzden uzmanlar geçişin, tehdit somutlaşmadan başlamasını öneriyor."
+    },
+    {
+      "type": "h2",
+      "text": "Kurumlar ne yapmalı?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Hangi sistemlerde hangi şifreleme algoritmalarının kullanıldığının envanterini çıkarın.",
+        "Uzun süre gizli kalması gereken verileri önceliklendirin.",
+        "Tedarikçilerinize PQC yol haritalarını sorun.",
+        "Algoritma değiştirmeyi kolaylaştıran “kripto çevikliği” (crypto-agility) tasarımını benimseyin."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "NIST Releases First 3 Finalized Post-Quantum Encryption Standards",
+      "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+      "publisher": "NIST"
+    },
+    {
+      "title": "Post-Quantum Cryptography Project",
+      "url": "https://csrc.nist.gov/projects/post-quantum-cryptography",
+      "publisher": "NIST CSRC"
+    }
+  ]
+}

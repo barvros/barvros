@@ -1,0 +1,54 @@
+{
+  "slug": "cipletler-islemci-tasariminda-yeni-donem",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Onlarca yıl boyunca işlemciler, tek bir silikon kalıbı (monolitik die) üzerinde üretildi. Ancak transistörler küçüldükçe ve tasarımlar büyüdükçe, dev tek parça yongalar üretmek hem daha pahalı hem de daha riskli hâle geldi."
+    },
+    {
+      "type": "h2",
+      "text": "Neden parçalara bölmek?"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Verim:** Bir silikon pulundaki tek bir kusur, büyük bir kalıbı tamamen çöpe atabilir. Küçük kalıplarda bir kusurun kaybettirdiği alan daha az olur.",
+        "**Esneklik:** Hesaplama çekirdekleri en ileri üretim sürecinde, giriş/çıkış birimleri ise daha olgun ve ucuz bir süreçte üretilebilir.",
+        "**Ölçeklenebilirlik:** Aynı yapı taşları farklı sayıda birleştirilerek farklı ürün segmentleri oluşturulabilir."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Bu yaklaşımın tüketici ve sunucu pazarındaki en bilinen örneklerinden biri, AMD’nin 2019’da Zen 2 mimarisiyle hesaplama yongalarını ayrı bir giriş/çıkış yongasından ayırmasıdır. Bugün pek çok üretici, yapay zekâ hızlandırıcılarından istemci işlemcilerine kadar benzer çok yongalı tasarımlar kullanıyor."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/cipletler-islemci-tasariminda-yeni-donem-2.jpg",
+      "alt": "Ortak bir taban üzerinde yan yana duran farklı boyutlarda dikdörtgen bloklar",
+      "caption": "Temsili görsel: Farklı işlevlere sahip yongalar tek bir paket üzerinde birleşir."
+    },
+    {
+      "type": "h2",
+      "text": "Ortak dil arayışı: UCIe"
+    },
+    {
+      "type": "p",
+      "text": "Farklı üreticilerin yongalarının aynı pakette konuşabilmesi için ortak bir arayüz gerekiyor. 2022’de duyurulan **UCIe (Universal Chiplet Interconnect Express)** konsorsiyumu, yongalar arası bağlantı için açık bir standart geliştirmeyi amaçlıyor."
+    },
+    {
+      "type": "h2",
+      "text": "Zorluklar"
+    },
+    {
+      "type": "p",
+      "text": "Çipletler arası iletişim, tek bir kalıp içindeki iletişime göre daha fazla gecikme ve enerji tüketimi getirebilir. Gelişmiş paketleme teknolojileri, ısı yönetimi ve test süreçleri, bu yaklaşımın başarısını belirleyen temel mühendislik alanları."
+    }
+  ],
+  "sources": [
+    {
+      "title": "UCIe Consortium",
+      "url": "https://www.uciexpress.org/",
+      "publisher": "UCIe"
+    }
+  ]
+}

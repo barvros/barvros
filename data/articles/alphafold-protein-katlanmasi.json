@@ -1,0 +1,54 @@
+{
+  "slug": "alphafold-protein-katlanmasi",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Proteinler, amino asit adı verilen yapı taşlarından oluşan uzun zincirlerdir. Bu zincirler hücre içinde belirli bir üç boyutlu şekle katlanır ve proteinin ne iş yaptığını büyük ölçüde bu şekil belirler."
+    },
+    {
+      "type": "h2",
+      "text": "Elli yıllık bir soru"
+    },
+    {
+      "type": "p",
+      "text": "Bir proteinin yalnızca amino asit dizisine bakarak nasıl katlanacağını tahmin etmek, uzun yıllar boyunca çözülmesi çok zor bir problem olarak kaldı. Deneysel yöntemlerle tek bir protein yapısını belirlemek aylar, hatta yıllar sürebiliyordu."
+    },
+    {
+      "type": "h2",
+      "text": "AlphaFold’un katkısı"
+    },
+    {
+      "type": "p",
+      "text": "Google DeepMind’ın geliştirdiği **AlphaFold** modeli, protein yapılarını birçok durumda deneysel sonuçlara yakın doğrulukla tahmin edebildiğini gösterdi. Bu çalışmalar nedeniyle Demis Hassabis ve John Jumper, protein tasarımı alanındaki çalışmalarıyla David Baker ile birlikte [2024 Nobel Kimya Ödülü’nü](https://www.nobelprize.org/prizes/chemistry/2024/summary/) paylaştı."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/alphafold-protein-katlanmasi-2.jpg",
+      "alt": "Spiral biçiminde kıvrılan ve kendi etrafında dönen soyut şerit",
+      "caption": "Temsili görsel: Proteinin işlevini büyük ölçüde üç boyutlu şekli belirler."
+    },
+    {
+      "type": "h2",
+      "text": "Sınırlar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tahmin edilen her yapı aynı güvenilirlikte değildir; modeller güven skorları sunar.",
+        "Proteinlerin hareketli, dinamik davranışlarını tek bir statik yapı tam olarak yansıtmaz.",
+        "Tahminler, deneysel doğrulamanın yerini tamamen almaz; onu hızlandırır ve yönlendirir."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Yine de bu araçlar, ilaç keşfinden enzim tasarımına kadar pek çok alanda araştırmacıların hızını değiştirmiş durumda."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Nobel Prize in Chemistry 2024 — Summary",
+      "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/",
+      "publisher": "NobelPrize.org"
+    }
+  ]
+}

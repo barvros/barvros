@@ -1,0 +1,87 @@
+/* ==========================================================================
+   BARVROS — Duyarlı (responsive) kurallar
+   Kırılma noktaları: 1100px (küçük masaüstü), 900px (tablet), 640px (mobil)
+   ========================================================================== */
+
+@media (max-width: 1100px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .main-nav a { padding: 8px 9px; font-size: .88rem; }
+  .filters { grid-template-columns: 1fr 1fr; }
+  .filters .field-search { grid-column: 1 / -1; }
+}
+
+@media (max-width: 900px) {
+  :root { --header-h: 60px; }
+  .main-nav, .cat-strip { display: none; }
+  .menu-toggle { display: inline-grid; }
+  .header-actions { margin-left: auto; }
+
+  .mobile-nav { border-top: 1px solid var(--line); background: var(--bg-2); max-height: calc(100vh - var(--header-h)); overflow-y: auto; }
+  .mobile-nav ul { list-style: none; margin: 0; padding: 8px 0 16px; }
+  .mobile-nav a { display: block; padding: 12px 0; font-weight: 600; border-bottom: 1px solid var(--line); }
+  .mobile-nav .mobile-nav-label { display: block; padding: 18px 0 4px; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-main { min-height: 440px; }
+  .hero-side { grid-template-rows: none; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hero-side .card { flex-direction: column; }
+  .hero-side .card-media { aspect-ratio: 16 / 9; flex: none; }
+  .hero-side .card-media img { position: static; }
+
+  .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-row { flex-direction: column; }
+  .card-row .card-media { flex: none; aspect-ratio: 16 / 9; }
+  .card-row .card-media img { position: static; }
+
+  .newsletter { grid-template-columns: 1fr; }
+
+  .article-layout { grid-template-columns: 1fr; }
+  .article-aside .toc-desktop { display: none; }
+  .toc-mobile { display: block; }
+  .sticky { position: static; }
+  .prose { max-width: none; }
+
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+  .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 15.5px; }
+  .logo { font-size: 1.35rem; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .hero-main { min-height: 400px; }
+  .hero-content p { font-size: 1rem; }
+  .hero-side { grid-template-columns: 1fr; }
+  .hero-side .card { flex-direction: row; }
+  .hero-side .card-media { flex: 0 0 38%; aspect-ratio: auto; }
+  .hero-side .card-media img { position: absolute; }
+  .section-head { flex-wrap: wrap; align-items: center; }
+
+  .filters { grid-template-columns: 1fr; padding: 14px; }
+  .search-form { flex-direction: column; }
+  .search-form .btn { width: 100%; }
+
+  .prose { font-size: 1.08rem; line-height: 1.72; }
+  .prose blockquote { font-size: 1.15rem; }
+  .byline { font-size: .85rem; }
+
+  .mini { grid-template-columns: 96px 1fr; }
+  .mini img { width: 96px; }
+  .popular-list li { grid-template-columns: 46px 1fr; }
+  .popular-list li::before { font-size: 1.7rem; }
+
+  .form-grid .row { grid-template-columns: 1fr; }
+  .author-card { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .footer-bottom { flex-direction: column; }
+  .cookie-banner { left: 10px; right: 10px; bottom: 10px; }
+  .cookie-actions .btn { flex: 1; }
+}
+
+@media print {
+  .site-header, .site-footer, .article-aside, .share, .ad-slot, .cookie-banner, .progress, .related, .toc-mobile { display: none !important; }
+  body { background: #fff; color: #000; }
+  .prose { color: #000; }
+  .prose a { color: #000; }
+}

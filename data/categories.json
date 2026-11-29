@@ -1,0 +1,10 @@
+[
+  { "slug": "yapay-zeka", "name": "Yapay Zekâ", "description": "Yeni yapay zekâ modelleri, araştırmalar, robotik ve makine öğrenmesi.", "hue": 205 },
+  { "slug": "bilim", "name": "Bilim", "description": "Bilimsel keşifler, fizik, biyoteknoloji ve laboratuvardan gelen gelişmeler.", "hue": 170 },
+  { "slug": "gelecek", "name": "Gelecek", "description": "Akıllı şehirler, yeni nesil ulaşım ve geleceği şekillendiren teknolojiler.", "hue": 265 },
+  { "slug": "donanim", "name": "Donanım", "description": "İşlemciler, ekran kartları, bilgisayarlar, telefonlar ve yeni cihazlar.", "hue": 190 },
+  { "slug": "yazilim", "name": "Yazılım", "description": "Uygulamalar, işletim sistemleri, programlama dilleri ve geliştirici araçları.", "hue": 220 },
+  { "slug": "uzay", "name": "Uzay", "description": "NASA, ESA, SpaceX, roketler, uydular ve astronomi.", "hue": 235 },
+  { "slug": "siber-guvenlik", "name": "Siber Güvenlik", "description": "Dijital güvenlik, veri gizliliği, kriptografi ve güvenlik araştırmaları.", "hue": 195 },
+  { "slug": "otomotiv", "name": "Otomotiv", "description": "Elektrikli araçlar, otonom sürüş ve ulaşım teknolojileri.", "hue": 210 }
+]

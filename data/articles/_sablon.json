@@ -1,0 +1,16 @@
+{
+  "slug": "haberin-adresi-buraya",
+  "blocks": [
+    { "type": "p", "text": "Giriş paragrafı. **Kalın**, *italik* ve [bağlantı](https://ornek.com) kullanabilirsiniz." },
+    { "type": "h2", "text": "Ara başlık (İçindekiler'de otomatik görünür)" },
+    { "type": "p", "text": "Paragraf metni." },
+    { "type": "figure", "src": "assets/images/haberin-adresi-buraya-2.jpg", "alt": "Görselin ne gösterdiğini anlatan açıklama", "caption": "Görsel altı yazısı.", "credit": "Fotoğraf: Kaynak / Lisans" },
+    { "type": "list", "items": ["Madde bir", "Madde iki"] },
+    { "type": "list", "ordered": true, "items": ["Birinci adım", "İkinci adım"] },
+    { "type": "quote", "text": "Kısa bir alıntı.", "cite": "Alıntının sahibi, kurumu" },
+    { "type": "callout", "text": "Okur notu veya önemli uyarı." }
+  ],
+  "sources": [
+    { "title": "Kaynağın başlığı", "url": "https://kaynak-adresi.com/sayfa", "publisher": "Yayıncı kurum" }
+  ]
+}

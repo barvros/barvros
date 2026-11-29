@@ -1,0 +1,82 @@
+{
+  "slug": "buyuk-dil-modelleri-nasil-calisir",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Bugün kullandığımız sohbet asistanlarının, kod yardımcılarının ve çeviri araçlarının çoğu aynı temel fikre dayanıyor: **büyük dil modelleri** (LLM). Bu modeller, çok büyük metin derlemleri üzerinde eğitilmiş ve bir metnin devamında hangi parçanın gelmesinin en olası olduğunu tahmin etmeyi öğrenmiş yapay sinir ağlarıdır."
+    },
+    {
+      "type": "h2",
+      "text": "Her şey token’la başlar"
+    },
+    {
+      "type": "p",
+      "text": "Model metni harf harf ya da kelime kelime değil, **token** adı verilen parçalar hâlinde işler. Bir token bazen tam bir kelime, bazen bir ek, bazen de tek bir noktalama işaretidir. Türkçe gibi eklemeli dillerde tek bir kelime birkaç token’a bölünebilir; bu da aynı uzunluktaki bir Türkçe metnin İngilizceye göre daha fazla token tutabilmesi anlamına gelir."
+    },
+    {
+      "type": "p",
+      "text": "Her token, modelin içinde yüzlerce ya da binlerce boyutlu bir sayı vektörüne dönüştürülür. Benzer anlamlarda kullanılan parçaların vektörleri eğitim sırasında birbirine yaklaşır."
+    },
+    {
+      "type": "h2",
+      "text": "Dikkat mekanizması: Hangi kelime hangisine bakıyor?"
+    },
+    {
+      "type": "p",
+      "text": "Günümüz dil modellerinin büyük çoğunluğu, Google araştırmacılarının 2017’de yayımladığı [“Attention Is All You Need”](https://arxiv.org/abs/1706.03762) makalesinde tanıtılan **Transformer** mimarisini temel alır. Bu mimarinin kalbinde *öz-dikkat* (self-attention) vardır: Model, bir cümledeki her token’ı işlerken diğer tüm token’ların ne kadar ilgili olduğunu hesaplar."
+    },
+    {
+      "type": "figure",
+      "src": "assets/images/buyuk-dil-modelleri-nasil-calisir-2.jpg",
+      "alt": "Token’lar arasındaki dikkat ilişkilerini temsil eden kesişen çizgilerden oluşan soyut diyagram",
+      "caption": "Temsili görsel: Öz-dikkat, her token’ın diğer token’larla ilişkisini ağırlıklandırır."
+    },
+    {
+      "type": "p",
+      "text": "Örneğin “Kedi masanın üstüne çıktı çünkü o yorgundu” cümlesinde “o” zamirinin “kedi”ye mi “masa”ya mı işaret ettiğini çözmek, dikkat ağırlıklarının işidir. Önceki yinelemeli (RNN) yaklaşımların aksine Transformer, metnin tamamına paralel olarak bakabildiği için büyük donanımlarda çok daha verimli eğitilebilir."
+    },
+    {
+      "type": "h2",
+      "text": "Eğitim iki aşamada ilerler"
+    },
+    {
+      "type": "list",
+      "items": [
+        "**Ön eğitim:** Model, devasa metin derlemleri üzerinde bir sonraki token’ı tahmin etmeye çalışır. Dilbilgisi, olgusal bilgi ve akıl yürütme kalıpları bu aşamada dolaylı olarak öğrenilir.",
+        "**İnce ayar ve hizalama:** Ardından model, örnek soru-cevaplar ve insan geri bildirimiyle talimatlara uygun, yardımsever ve güvenli yanıtlar vermesi için ayarlanır. İnsan geri bildiriminden pekiştirmeli öğrenme (RLHF) yaklaşımı, [InstructGPT çalışmasıyla](https://arxiv.org/abs/2203.02155) geniş çapta tanınmıştır."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Model gerçekten “anlıyor” mu?"
+    },
+    {
+      "type": "p",
+      "text": "Bu, araştırmacılar arasında hâlâ tartışılan bir soru. Kesin olan şu: Modeller istatistiksel örüntülerden yola çıkarak son derece akıcı metinler üretebiliyor, ancak ürettikleri her bilginin doğru olduğu garanti değil. Modelin kendinden emin bir tonla uydurma bilgi üretmesine **halüsinasyon** deniyor."
+    },
+    {
+      "type": "callout",
+      "text": "Okur notu: Bir dil modelinden aldığınız tarih, sayı veya alıntı gibi bilgileri birincil kaynaktan doğrulamak iyi bir alışkanlıktır."
+    },
+    {
+      "type": "h2",
+      "text": "Sonuç"
+    },
+    {
+      "type": "p",
+      "text": "Büyük dil modelleri sihir değil; çok büyük ölçekte uygulanan olasılık hesabı, dikkat mekanizması ve dikkatli bir eğitim sürecinin ürünü. Nasıl çalıştıklarını bilmek, onları hem daha verimli hem de daha bilinçli kullanmamızı sağlıyor."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Attention Is All You Need (Vaswani vd., 2017)",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "publisher": "arXiv"
+    },
+    {
+      "title": "Training language models to follow instructions with human feedback (Ouyang vd., 2022)",
+      "url": "https://arxiv.org/abs/2203.02155",
+      "publisher": "arXiv"
+    }
+  ]
+}
